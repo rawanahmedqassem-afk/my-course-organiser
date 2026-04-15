@@ -1,0 +1,47 @@
+body{background-color:#d2b48c;
+color:black;
+font-family:Arial;
+margin:0;}
+header{background:#8b6f47;
+color:white;
+text-align: center;
+padding: 15px;}
+nav{background: #6b4f2a;
+text-align: center;
+padding: 10px;}
+nav a{color:white;
+text-decoration: none;
+margin: 10px;}
+
+nav a:hover{color:gold}
+main{padding:20px}
+footer{background:#8b6f47;
+color:white;
+text-align: center;
+padding: 10px;}
+
+table{width: 100%;
+border-collapse: collapse;}
+td,th{border: 1px solid black;
+padding:10px;
+text-align:center;}
+th{color:white;
+background:#6b4f2a;}
+tr:hover{background:#c9a97a}
+
+input,textarea{width:100%;
+padding: 8px;
+margin:5px;}
+
+button{background:#6b4f2a;
+color:white;
+padding:10px;
+border:none;}
+
+button hover{background:gold;
+color:black;}
+
+
+media (max-width:600px)©nav a{display:block;
+margin:5px;}
+
